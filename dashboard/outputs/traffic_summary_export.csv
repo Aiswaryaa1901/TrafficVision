@@ -1,0 +1,12 @@
+minute_index,video_time,total_flow,flow_per_minute,congestion_level,cars,buses,trucks,two_wheelers,observed,complete,away_from_camera_total,away_from_camera_level,towards_camera_total,towards_camera_level
+0,00:00,46,46.0,HEAVY,37,8,1,0,True,True,22,HEAVY,24,HEAVY
+1,01:00,33,33.0,MODERATE,30,3,0,0,True,True,15,MODERATE,18,MODERATE
+2,02:00,42,42.0,HEAVY,37,3,2,0,True,True,18,MODERATE,24,HEAVY
+3,03:00,39,39.0,MODERATE,36,2,1,0,True,True,18,MODERATE,21,HEAVY
+4,04:00,30,30.0,MODERATE,29,1,0,0,True,True,16,MODERATE,14,MODERATE
+5,05:00,26,26.0,MODERATE,20,6,0,0,True,True,15,MODERATE,11,MODERATE
+6,06:00,36,36.0,MODERATE,30,4,2,0,True,True,21,HEAVY,15,MODERATE
+7,07:00,46,46.0,HEAVY,43,1,2,0,True,True,22,HEAVY,24,HEAVY
+8,08:00,21,21.0,MODERATE,17,3,1,0,True,True,9,FREE,12,MODERATE
+9,09:00,37,37.0,MODERATE,33,2,2,0,True,True,21,HEAVY,16,MODERATE
+10,10:00,8,8.0,FREE,8,0,0,0,True,False,3,FREE,5,FREE
