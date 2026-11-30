@@ -109,7 +109,7 @@ def test_video_tracker_runs_headless_and_feeds_member3(vt, monkeypatch, tmp_path
     make_video(video, frames=60, fps=10)                 # 6 s, 320x240: the 960 px line is off-frame
     monkeypatch.setattr(vt, "detect_frame", moving_car_detector())
     out = tmp_path / "vehicle_counts.json"
-    assert vt.run(video, out, show=False) == 0
+    assert vt.run(video, out, show=False, directional=False) == 0
 
     data = json.loads(out.read_text())
     assert data and data[0]["minute"] == 0 and set(data[0]["lanes"]) == {"lane_1", "lane_2", "lane_3", "lane_4"}
@@ -144,7 +144,7 @@ def test_video_tracker_handles_missing_video_and_zero_fps(vt, monkeypatch, tmp_p
     monkeypatch.setattr(vt, "detect_frame", moving_car_detector())
     out = tmp_path / "zero_fps.json"
     video.touch()
-    assert vt.run(video, out, show=False) == 0
+    assert vt.run(video, out, show=False, directional=False) == 0
     meta = json.loads((tmp_path / "vehicle_counts_meta.json").read_text())
     assert meta["fps_assumed"] is True and meta["fps"] == 25.0
 
@@ -166,3 +166,5 @@ def test_invalid_timestamp_does_not_create_minute_zero_count():
     assert t.vehicle_count == 1
     assert 0 not in t.minute_counts
     assert t.minute_counts[1]["lane_1"]["cars"] == 1
+
+    

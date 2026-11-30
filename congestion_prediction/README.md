@@ -25,7 +25,7 @@ congestion_prediction/
   pipeline.py               build_traffic_report() / save_report()  <- Member 4 entry point
   synthetic.py              SYNTHETIC demo/test data generator (never real traffic)
   examples/run_congestion.py   command-line demo
-  tests/                    88 automated tests (pytest)
+  tests/                    87 automated tests (pytest)
   requirements.txt  .gitignore  README.md
 ```
 
@@ -46,7 +46,7 @@ python -m pip install -r congestion_prediction\requirements.txt     # only pytes
 
 Recorded environment of the development run: Python 3.12.3, pytest 9.2.0 (tests only); the
 Member 2 integration tests also use opencv 5.0.0 / numpy 2.5.4 (Member 1's dependencies; those
-tests skip themselves if cv2 is missing). **Verified on Windows with Python 3.14.7 and pytest 9.2.0; other Python versions and platforms have not been verified (written to
+tests skip themselves if cv2 is missing). **Not run** on Python 3.9-3.11 or on Windows (written to
 be compatible: `pathlib`, no absolute paths).
 
 ## 3. Run
@@ -204,7 +204,7 @@ Verified here only with a **stubbed detector and a synthetic clip** (no real YOL
 
 ## 11. Tests
 
-`python -m pytest congestion_prediction\tests -v` - 88 tests: classification (free/moderate/heavy, empty, invalid,
+`python -m pytest congestion_prediction\tests -v` - 87 tests: classification (free/moderate/heavy, empty, invalid,
 missing and different categories, boundaries, PCU, lanes), data processing (JSON, CSV, missing/duplicate timestamps,
 cumulative differences, counter resets, invalid numbers, metadata), forecasting (enough/insufficient/missing data,
 horizons, structure, non-negative, determinism, chronological evaluation), the report, and Member 2 integration.

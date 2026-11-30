@@ -1,0 +1,630 @@
+{
+    "schema_version": "1.0",
+    "status": "ok_with_warnings",
+    "error": null,
+    "data_source": {
+        "label": "member2",
+        "file": "vehicle_counts.json",
+        "counts_are_cumulative": false
+    },
+    "interval_minutes": 1,
+    "classification": {
+        "method": "estimated traffic-flow based (vehicles per minute)",
+        "uses_pcu_weights": false,
+        "lanes": 2,
+        "thresholds_vehicles_per_minute": {
+            "FREE_up_to": 20.0,
+            "MODERATE_up_to": 40.0
+        },
+        "note": "thresholds are configurable assumptions, not calibrated on labelled data"
+    },
+    "history": [
+        {
+            "index": 0,
+            "video_time": "00:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 37,
+                "buses": 8,
+                "trucks": 1,
+                "two_wheelers": 0,
+                "total": 46
+            },
+            "flow_per_minute": 46.0,
+            "congestion": {
+                "level": "HEAVY",
+                "flow_per_minute": 46.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 21,
+                        "buses": 1,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 22
+                    },
+                    "flow_per_minute": 22.0,
+                    "level": "HEAVY"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 16,
+                        "buses": 7,
+                        "trucks": 1,
+                        "two_wheelers": 0,
+                        "total": 24
+                    },
+                    "flow_per_minute": 24.0,
+                    "level": "HEAVY"
+                }
+            }
+        },
+        {
+            "index": 1,
+            "video_time": "01:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 30,
+                "buses": 3,
+                "trucks": 0,
+                "two_wheelers": 0,
+                "total": 33
+            },
+            "flow_per_minute": 33.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 33.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 14,
+                        "buses": 1,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 15
+                    },
+                    "flow_per_minute": 15.0,
+                    "level": "MODERATE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 16,
+                        "buses": 2,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 18
+                    },
+                    "flow_per_minute": 18.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 2,
+            "video_time": "02:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 37,
+                "buses": 3,
+                "trucks": 2,
+                "two_wheelers": 0,
+                "total": 42
+            },
+            "flow_per_minute": 42.0,
+            "congestion": {
+                "level": "HEAVY",
+                "flow_per_minute": 42.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 17,
+                        "buses": 1,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 18
+                    },
+                    "flow_per_minute": 18.0,
+                    "level": "MODERATE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 20,
+                        "buses": 2,
+                        "trucks": 2,
+                        "two_wheelers": 0,
+                        "total": 24
+                    },
+                    "flow_per_minute": 24.0,
+                    "level": "HEAVY"
+                }
+            }
+        },
+        {
+            "index": 3,
+            "video_time": "03:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 36,
+                "buses": 2,
+                "trucks": 1,
+                "two_wheelers": 0,
+                "total": 39
+            },
+            "flow_per_minute": 39.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 39.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 17,
+                        "buses": 0,
+                        "trucks": 1,
+                        "two_wheelers": 0,
+                        "total": 18
+                    },
+                    "flow_per_minute": 18.0,
+                    "level": "MODERATE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 19,
+                        "buses": 2,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 21
+                    },
+                    "flow_per_minute": 21.0,
+                    "level": "HEAVY"
+                }
+            }
+        },
+        {
+            "index": 4,
+            "video_time": "04:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 29,
+                "buses": 1,
+                "trucks": 0,
+                "two_wheelers": 0,
+                "total": 30
+            },
+            "flow_per_minute": 30.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 30.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 16,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 16
+                    },
+                    "flow_per_minute": 16.0,
+                    "level": "MODERATE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 13,
+                        "buses": 1,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 14
+                    },
+                    "flow_per_minute": 14.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 5,
+            "video_time": "05:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 20,
+                "buses": 6,
+                "trucks": 0,
+                "two_wheelers": 0,
+                "total": 26
+            },
+            "flow_per_minute": 26.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 26.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 15,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 15
+                    },
+                    "flow_per_minute": 15.0,
+                    "level": "MODERATE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 5,
+                        "buses": 6,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 11
+                    },
+                    "flow_per_minute": 11.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 6,
+            "video_time": "06:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 30,
+                "buses": 4,
+                "trucks": 2,
+                "two_wheelers": 0,
+                "total": 36
+            },
+            "flow_per_minute": 36.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 36.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 19,
+                        "buses": 2,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 21
+                    },
+                    "flow_per_minute": 21.0,
+                    "level": "HEAVY"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 11,
+                        "buses": 2,
+                        "trucks": 2,
+                        "two_wheelers": 0,
+                        "total": 15
+                    },
+                    "flow_per_minute": 15.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 7,
+            "video_time": "07:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 43,
+                "buses": 1,
+                "trucks": 2,
+                "two_wheelers": 0,
+                "total": 46
+            },
+            "flow_per_minute": 46.0,
+            "congestion": {
+                "level": "HEAVY",
+                "flow_per_minute": 46.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 22,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 22
+                    },
+                    "flow_per_minute": 22.0,
+                    "level": "HEAVY"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 21,
+                        "buses": 1,
+                        "trucks": 2,
+                        "two_wheelers": 0,
+                        "total": 24
+                    },
+                    "flow_per_minute": 24.0,
+                    "level": "HEAVY"
+                }
+            }
+        },
+        {
+            "index": 8,
+            "video_time": "08:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 17,
+                "buses": 3,
+                "trucks": 1,
+                "two_wheelers": 0,
+                "total": 21
+            },
+            "flow_per_minute": 21.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 21.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 9,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 9
+                    },
+                    "flow_per_minute": 9.0,
+                    "level": "FREE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 8,
+                        "buses": 3,
+                        "trucks": 1,
+                        "two_wheelers": 0,
+                        "total": 12
+                    },
+                    "flow_per_minute": 12.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 9,
+            "video_time": "09:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": true,
+            "vehicle_flow": {
+                "cars": 33,
+                "buses": 2,
+                "trucks": 2,
+                "two_wheelers": 0,
+                "total": 37
+            },
+            "flow_per_minute": 37.0,
+            "congestion": {
+                "level": "MODERATE",
+                "flow_per_minute": 37.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 20,
+                        "buses": 0,
+                        "trucks": 1,
+                        "two_wheelers": 0,
+                        "total": 21
+                    },
+                    "flow_per_minute": 21.0,
+                    "level": "HEAVY"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 13,
+                        "buses": 2,
+                        "trucks": 1,
+                        "two_wheelers": 0,
+                        "total": 16
+                    },
+                    "flow_per_minute": 16.0,
+                    "level": "MODERATE"
+                }
+            }
+        },
+        {
+            "index": 10,
+            "video_time": "10:00",
+            "timestamp": null,
+            "observed": true,
+            "complete": false,
+            "vehicle_flow": {
+                "cars": 8,
+                "buses": 0,
+                "trucks": 0,
+                "two_wheelers": 0,
+                "total": 8
+            },
+            "flow_per_minute": 8.0,
+            "congestion": {
+                "level": "FREE",
+                "flow_per_minute": 8.0
+            },
+            "lanes": {
+                "away_from_camera": {
+                    "vehicle_flow": {
+                        "cars": 3,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 3
+                    },
+                    "flow_per_minute": 3.0,
+                    "level": "FREE"
+                },
+                "towards_camera": {
+                    "vehicle_flow": {
+                        "cars": 5,
+                        "buses": 0,
+                        "trucks": 0,
+                        "two_wheelers": 0,
+                        "total": 5
+                    },
+                    "flow_per_minute": 5.0,
+                    "level": "FREE"
+                }
+            }
+        }
+    ],
+    "latest": {
+        "index": 9,
+        "video_time": "09:00",
+        "timestamp": null,
+        "observed": true,
+        "complete": true,
+        "vehicle_flow": {
+            "cars": 33,
+            "buses": 2,
+            "trucks": 2,
+            "two_wheelers": 0,
+            "total": 37
+        },
+        "flow_per_minute": 37.0,
+        "congestion": {
+            "level": "MODERATE",
+            "flow_per_minute": 37.0
+        },
+        "lanes": {
+            "away_from_camera": {
+                "vehicle_flow": {
+                    "cars": 20,
+                    "buses": 0,
+                    "trucks": 1,
+                    "two_wheelers": 0,
+                    "total": 21
+                },
+                "flow_per_minute": 21.0,
+                "level": "HEAVY"
+            },
+            "towards_camera": {
+                "vehicle_flow": {
+                    "cars": 13,
+                    "buses": 2,
+                    "trucks": 1,
+                    "two_wheelers": 0,
+                    "total": 16
+                },
+                "flow_per_minute": 16.0,
+                "level": "MODERATE"
+            }
+        },
+        "is_partial": false
+    },
+    "prediction": {
+        "kind": "forecast",
+        "status": "limited_data",
+        "message": "short history: forecast is a rough estimate",
+        "method": "weighted_moving_average",
+        "method_selection": "only 10 points (< 12): too few to compare methods, using the weighted moving average default",
+        "interval_minutes": 1,
+        "history_points_used": 10,
+        "observed_points_used": 10,
+        "interpolated_points": 0,
+        "data_cleaning": {
+            "input_points": 11,
+            "invalid_or_missing": 1,
+            "interpolated": 0,
+            "dropped_before_long_gap": 0
+        },
+        "parameters": {
+            "wma_window": 5,
+            "ses_alpha": 0.4,
+            "holt_alpha": 0.4,
+            "holt_beta": 0.1,
+            "holt_phi": 0.9
+        },
+        "horizons": {
+            "next_5_minutes": {
+                "minutes": 5,
+                "predicted_vehicle_flow": 33.67,
+                "predicted_vehicles_in_window": 168.3,
+                "predicted_level": "MODERATE"
+            },
+            "next_10_minutes": {
+                "minutes": 10,
+                "predicted_vehicle_flow": 33.67,
+                "predicted_vehicles_in_window": 336.7,
+                "predicted_level": "MODERATE"
+            },
+            "next_15_minutes": {
+                "minutes": 15,
+                "predicted_vehicle_flow": 33.67,
+                "predicted_vehicles_in_window": 505.0,
+                "predicted_level": "MODERATE"
+            }
+        },
+        "based_on": {
+            "last_history_interval_index": 10,
+            "forecast_starts_after_video_time": "10:00",
+            "note": "history = measured counts; prediction = estimates for the future"
+        }
+    },
+    "evaluation": {
+        "status": "not_evaluated",
+        "reason": "only 10 usable intervals; need at least 13 for a train/test evaluation. Not enough data to evaluate reliably.",
+        "points": 10,
+        "interval_minutes": 1,
+        "methodology": "chronological hold-out, forecasts from past data only",
+        "unit": "vehicles per minute (average over the horizon window)",
+        "train_range": null,
+        "test_range": null,
+        "per_horizon": {}
+    },
+    "data_quality": {
+        "records_read": 11,
+        "entries_accepted": 22,
+        "entries_rejected": 0,
+        "invalid_value_entries": 0,
+        "duplicate_entries": 0,
+        "counter_resets": 0,
+        "gap_spread_events": 0,
+        "missing_category_entries": 0,
+        "assumptions": {
+            "counts_are_cumulative": false,
+            "missing_interval_policy": "missing",
+            "duplicate_policy": "last",
+            "absent_category_means_zero": true
+        },
+        "lanes_seen": [
+            "away_from_camera",
+            "towards_camera"
+        ],
+        "interval_count": 11,
+        "observed_intervals": 11,
+        "missing_intervals": 0,
+        "partial_intervals": 1,
+        "last_interval_completeness": "partial",
+        "video_duration_seconds": 616.367,
+        "status": "ok",
+        "warnings": [],
+        "lanes_assumed": false
+    },
+    "disclaimer": "Estimated traffic-flow-based congestion classification and forecast. It is decision-support information only: speed, occupancy and road geometry are not measured, and it must not be used for automatic traffic or signal control. Human operators remain responsible for traffic-management decisions."
+}

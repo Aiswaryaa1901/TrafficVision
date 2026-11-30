@@ -1,0 +1,31 @@
+[
+    {
+        "minute": 0,
+        "lanes": {
+            "lane_1": {
+                "cars": 1,
+                "buses": 0,
+                "trucks": 1,
+                "two_wheelers": 0
+            },
+            "lane_2": {
+                "cars": 1,
+                "buses": 0,
+                "trucks": 0,
+                "two_wheelers": 0
+            },
+            "lane_3": {
+                "cars": 1,
+                "buses": 0,
+                "trucks": 0,
+                "two_wheelers": 0
+            },
+            "lane_4": {
+                "cars": 1,
+                "buses": 0,
+                "trucks": 0,
+                "two_wheelers": 0
+            }
+        }
+    }
+]

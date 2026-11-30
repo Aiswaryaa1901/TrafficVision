@@ -19,13 +19,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# TrafficVision temporary files
+# Temporary inspection scripts
 inspect_lanes.py
 test_frames.py
-
-# Sample videos and frames
-sample_data/*.mp4
-sample_data/*.jpg
-
-# YOLO model weights
-*.pt

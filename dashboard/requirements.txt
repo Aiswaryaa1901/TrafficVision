@@ -1,0 +1,5 @@
+# TrafficVision Dashboard Requirements
+# Python 3.9 - 3.12 compatible
+streamlit>=1.30.0
+plotly>=5.18.0
+requests>=2.28.0

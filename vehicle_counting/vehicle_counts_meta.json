@@ -1,0 +1,17 @@
+{
+    "video_file": "Traffic1.mp4",
+    "fps": 25.0,
+    "fps_assumed": false,
+    "frames_processed": 2255,
+    "duration_seconds": 90.2,
+    "last_minute_index": 1,
+    "run_completed": true,
+    "counting_line_x": 960,
+    "lane_boundaries": [
+        300,
+        459,
+        647
+    ],
+    "total_crossings": 101,
+    "unmapped_class_crossings": 0
+}
